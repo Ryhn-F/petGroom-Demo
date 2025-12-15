@@ -47,7 +47,7 @@ export function AboutSection() {
               <div className="absolute -bottom-6 -left-6 w-20 h-20 bg-green-400 rounded-full opacity-60 hidden lg:block" />
 
               {/* Experience Badge */}
-              <div className="absolute bottom-8 right-0 lg:-right-8 bg-white rounded-2xl p-6 shadow-xl shadow-green-500/10">
+              <div className="absolute bottom-8 right-0 lg:right-8 bg-white rounded-2xl p-6 border border-gray-200 shadow-xl shadow-green-500/10">
                 <p className="text-4xl font-bold text-green-600">10+</p>
                 <p className="text-sm text-gray-600">
                   Tahun
@@ -84,7 +84,7 @@ export function AboutSection() {
               {features.map((feature, index) => (
                 <div
                   key={index}
-                  className="flex gap-4 p-4 rounded-2xl hover:bg-green-50 transition-colors"
+                  className="flex gap-4 p-4 rounded-2xl  border border-gray-200 shadow-lg shadow-green-500/20 transition-colors"
                 >
                   <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center flex-shrink-0 shadow-lg shadow-green-500/20">
                     <feature.icon className="w-6 h-6 text-white" />
